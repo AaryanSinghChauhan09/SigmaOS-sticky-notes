@@ -24,7 +24,7 @@ impl NoteColor {
             Self::Green => "green",
         }
     }
-    pub fn from_str(s: &str) -> Option<Self> {
+    pub fn parse(s: &str) -> Option<Self> {
         match s {
             "yellow" => Some(Self::Yellow),
             "pink" => Some(Self::Pink),
@@ -184,7 +184,7 @@ impl StickyNotesManager {
             if f.len() < 10 {
                 continue;
             }
-            let (Ok(id), Some(color)) = (f[0].parse::<u64>(), NoteColor::from_str(f[1])) else {
+            let (Ok(id), Some(color)) = (f[0].parse::<u64>(), NoteColor::parse(f[1])) else {
                 continue;
             };
             let num = |i: usize| f.get(i).and_then(|s| s.parse().ok()).unwrap_or(0);
@@ -198,8 +198,8 @@ impl StickyNotesManager {
                     id,
                     text,
                     color,
-                    x: num(2) as i32,
-                    y: num(3) as i32,
+                    x: num(2),
+                    y: num(3),
                     width: num(4) as u32,
                     height: num(5) as u32,
                     z_order: z,
