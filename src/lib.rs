@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-sticky-notes — desktop sticky notes (Linux Mint `sticky` parity).
 //!
 //! Note model with color, position, size, lock, and z-order; manager

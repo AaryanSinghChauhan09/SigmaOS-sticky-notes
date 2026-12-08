@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-sticky-notes — sticky notes manager CLI.
 //!
 //! Commands (state persisted to --file PATH or $XDG_DATA_HOME/sigmaos/sticky-notes.txt):
