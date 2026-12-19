@@ -1,6 +1,6 @@
 ---
 name: sigmaos-sticky-notes-maintenance
-description: Maintain SigmaOS-sticky-notes (system): Sticky notes applet
+description: "Maintain SigmaOS-sticky-notes (system): Sticky notes applet"
 ---
 
 # SigmaOS-sticky-notes Maintenance & Parity Skill
