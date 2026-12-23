@@ -1,9 +1,9 @@
 # SigmaOS-sticky-notes
 
 - **Description:** Sticky notes applet
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~518 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Depends on:** `SigmaOS-system`
 
 ## CLI
